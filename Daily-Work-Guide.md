@@ -33,7 +33,7 @@ Each working day should include:
 
 ### Step 3: Branch and Initial Pull Request
 
-* Create a new branch if it doesn't exist.
+* Create a [new branch](https://docs.github.com/en/issues/tracking-your-work-with-issues/using-issues/creating-a-branch-for-an-issue) if it doesn't exist.
 * Push an initial commit immediately to GitHub.
 * Open a **Pull Request (PR)**, clearly filling out:
 
